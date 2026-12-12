@@ -13,9 +13,11 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://zappit.shop"),
+  manifest: "/manifest.json",
   title: "Zappit — Skip the walk. Not the meal.",
   description:
-    "Campus food delivery for students. Order from every canteen, café and late-night stall on campus and get it at your hostel, lab or lecture hall. Download for Android at zappit.shop.",
+    "Campus food delivery for students. Order from every canteen, café and late-night stall on campus and get it at your hostel, lab or lecture hall. Download the Android app at zappit.shop.",
   icons: {
     icon: "/favicon.png",
     apple: "/icon.png",

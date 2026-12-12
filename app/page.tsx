@@ -1,6 +1,5 @@
 "use client";
 
-import { ReactLenis } from "@studio-freight/react-lenis";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { Features } from "@/components/Features";
@@ -13,7 +12,7 @@ import { ScrollDelivery } from "@/components/ScrollDelivery";
 
 export default function Home() {
   return (
-    <ReactLenis root>
+    <>
       <Navbar />
       {/* The delivery road covers this whole wrapper, top to bottom */}
       <div className="relative">
@@ -28,6 +27,6 @@ export default function Home() {
         <Footer />
         <ScrollDelivery />
       </div>
-    </ReactLenis>
+    </>
   );
 }

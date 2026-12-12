@@ -1,10 +1,10 @@
-import { APP_URL } from "@/lib/site";
+import { CONTACT_EMAIL, DOWNLOAD_URL, PRIVACY_URL, TERMS_URL } from "@/lib/site";
 
 const links = [
-  { href: "#why", label: "Why Zappit" },
-  { href: "#day", label: "A day on Zappit" },
-  { href: "#how", label: "How it works" },
-  { href: APP_URL, label: "Download" },
+  { href: "/#why", label: "Why Zappit" },
+  { href: "/#day", label: "A day on Zappit" },
+  { href: "/#how", label: "How it works" },
+  { href: DOWNLOAD_URL, label: "Download" },
 ];
 
 export function Footer() {
@@ -30,8 +30,12 @@ export function Footer() {
       </div>
 
       <div className="mx-auto mt-12 flex max-w-7xl flex-col justify-between gap-2 border-t border-line pt-6 text-sm text-muted sm:flex-row">
-        <span>© 2026 Zappit</span>
-        <span>Android only, for now</span>
+        <span>© 2026 Zappit · Android only, for now</span>
+        <span className="flex flex-wrap gap-x-6 gap-y-2">
+          <a href={PRIVACY_URL} className="transition-colors duration-150 hover:text-foreground">Privacy</a>
+          <a href={TERMS_URL} className="transition-colors duration-150 hover:text-foreground">Terms</a>
+          <a href={`mailto:${CONTACT_EMAIL}`} className="transition-colors duration-150 hover:text-foreground">{CONTACT_EMAIL}</a>
+        </span>
       </div>
     </footer>
   );

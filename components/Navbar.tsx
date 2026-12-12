@@ -1,16 +1,16 @@
 import { APP_URL } from "@/lib/site";
 
 const links = [
-  { href: "#why", label: "Why Zappit" },
-  { href: "#day", label: "A day on Zappit" },
-  { href: "#how", label: "How it works" },
+  { href: "/#why", label: "Why Zappit" },
+  { href: "/#day", label: "A day on Zappit" },
+  { href: "/#how", label: "How it works" },
 ];
 
 export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
-        <a href="#" className="flex items-center gap-3 text-lg font-medium">
+        <a href="/" className="flex items-center gap-3 text-lg font-medium">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/icon.png" alt="" className="h-8 w-8 rounded-lg" />
           Zappit
