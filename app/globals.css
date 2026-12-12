@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Zappit tokens. Ink ramp tinted toward the brand navy, one amber accent. */
+@theme inline {
+  --color-deep: #080E21;
+  --color-background: #0B132B;
+  --color-surface: #111A33;
+  --color-raised: #18223D;
+  --color-foreground: #EEF0F5;
+  --color-secondary: #A3A9B8;
+  --color-muted: #7A8296;
+  --color-primary: #FFC107;
+  --color-primary-hover: #FFCD38;
+  --color-line: rgb(238 240 245 / 0.08);
+  --color-line-strong: rgb(238 240 245 / 0.14);
+
+  --font-sans: var(--font-outfit), sans-serif;
+  --font-display: var(--font-bricolage), var(--font-outfit), sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  background-color: #0B132B;
+  color: #EEF0F5;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0B132B;
+  color: #EEF0F5;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid #FFC107;
+  outline-offset: 2px;
+}
