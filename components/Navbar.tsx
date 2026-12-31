@@ -22,7 +22,7 @@ export function Navbar() {
           </Link>
         ))}
       </nav>
-      <Link className="btn" href={DOWNLOAD_URL}>
+      <Link className="btn s" href={DOWNLOAD_URL}>
         Download
       </Link>
     </header>

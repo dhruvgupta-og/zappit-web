@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Outfit } from "next/font/google";
+import { Motion } from "@/components/Motion";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F3B93F",
+  themeColor: "#FFFFFF",
 };
 
 export default function RootLayout({
@@ -34,9 +35,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${figtree.variable} antialiased`}>
+    <html lang="en" suppressHydrationWarning className={`${outfit.variable} ${figtree.variable} antialiased`}>
       <body className="selection:bg-primary selection:text-background">
+        {/* Turns the scroll scenes on before the first paint, unless motion is reduced */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.add('live')",
+          }}
+        />
         {children}
+        <Motion />
       </body>
     </html>
   );
