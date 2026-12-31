@@ -1,4 +1,4 @@
-import { APP_URL, APP_VERSION } from "@/lib/site";
+import { APP_FILE, APP_URL, APP_VERSION } from "@/lib/site";
 import { TokenStub } from "./DownloadToken";
 
 const steps = [
@@ -20,7 +20,7 @@ export function OrderStory() {
         <div className="intro" data-intro>
           <h1>Canteen food at your hostel door</h1>
           <p>Order from the canteens on your campus, pay by UPI and follow the rider to your block.</p>
-          <a className="btn" href={APP_URL} download="ZAPPIT.apk" data-token>
+          <a className="btn" href={APP_URL} download={APP_FILE} data-token>
             Download for Android
           </a>
         </div>
@@ -96,7 +96,7 @@ export function OrderStory() {
             Android only for now. <span className="scan">On a laptop, scan it with your phone.</span>
           </p>
         </div>
-        <a className="tk gold slip" href={APP_URL} download="ZAPPIT.apk" data-slip data-token>
+        <a className="tk gold slip" href={APP_URL} download={APP_FILE} data-slip data-token>
           <span className="a">
             <span className="face pin" data-pin aria-hidden>
               <b>Delivery PIN</b>

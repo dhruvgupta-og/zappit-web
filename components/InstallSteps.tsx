@@ -1,4 +1,5 @@
 import { Download, MapPin } from "lucide-react";
+import { APP_FILE } from "@/lib/site";
 
 // Each row plays the thing it describes once, when it scrolls into view.
 export function InstallSteps() {
@@ -18,7 +19,7 @@ export function InstallSteps() {
             <div className="r">
               <Download className="ic" aria-hidden />
               <span>
-                <b>ZAPPIT.apk</b>Download complete
+                <b>{APP_FILE}</b>Download complete
               </span>
             </div>
             <div className="pb">
