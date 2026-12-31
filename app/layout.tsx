@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Outfit, Bricolage_Grotesque } from "next/font/google";
+import { Figtree, Outfit } from "next/font/google";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -7,17 +7,17 @@ const outfit = Outfit({
   subsets: ["latin"],
 });
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
+const figtree = Figtree({
+  variable: "--font-figtree",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zappit.shop"),
   manifest: "/manifest.json",
-  title: "Zappit — Skip the walk. Not the meal.",
+  title: "Zappit: canteen food at your hostel door",
   description:
-    "Campus food delivery for students. Order from every canteen, café and late-night stall on campus and get it at your hostel, lab or lecture hall. Download the Android app at zappit.shop.",
+    "Campus food delivery for students. Order from the canteens on your campus, pay by UPI and follow the rider to your block. Download the Android app at zappit.shop.",
   icons: {
     icon: "/favicon.png",
     apple: "/icon.png",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B132B",
+  themeColor: "#F3B93F",
 };
 
 export default function RootLayout({
@@ -34,8 +34,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${bricolage.variable} h-full antialiased`}>
-      <body className="min-h-full bg-background text-foreground selection:bg-primary selection:text-background font-sans">
+    <html lang="en" className={`${outfit.variable} ${figtree.variable} antialiased`}>
+      <body className="selection:bg-primary selection:text-background">
         {children}
       </body>
     </html>

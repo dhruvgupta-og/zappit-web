@@ -6,10 +6,8 @@ export const APP_HOST = "zappit.shop";
 
 // The APK is served from /public/downloads by this site.
 export const APP_URL = "/downloads/ZAPPIT.apk";
-export const APP_VERSION_LABEL = "v1.0.1";
-
-// Real app screenshot shown in the hero phone.
-export const APP_SCREEN = "/zappit/screens/home.png";
+export const APP_VERSION = "1.0.1";
+export const APP_SIZE_MB = 93;
 
 export const CONTACT_EMAIL = "zappt.shop@gmail.com";
 
