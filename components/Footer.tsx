@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, DOWNLOAD_URL, PRIVACY_URL, TERMS_URL } from "@/lib/site";
+import { CONTACT_EMAIL, DOWNLOAD_URL, POLICIES } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -9,8 +9,9 @@ export function Footer() {
         Zappit
       </span>
       <a href={DOWNLOAD_URL}>Download</a>
-      <a href={PRIVACY_URL}>Privacy</a>
-      <a href={TERMS_URL}>Terms</a>
+      {POLICIES.map((p) => (
+        <a key={p.href} href={p.href}>{p.label}</a>
+      ))}
       <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
       <p>Made by students who were also too lazy to walk. Canteens, names, orders and the map in the phone screens are samples.</p>
     </footer>
